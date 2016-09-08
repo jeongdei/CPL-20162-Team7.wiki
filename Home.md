@@ -1,4 +1,4 @@
-Welcome to the CPL-20162-Team7 wiki!
+09/08
 오늘 아이디어 회의에서 나온 거
 1. 융털
 2. 우주
